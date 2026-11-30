@@ -1,1 +1,244 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Kashy's Cafe</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+  const hour = new Date().getHours();
+  const day = new Date().getDay();
+  const isWeekend = day == 6 || day == 0;
+  const isWeekday = !isWeekend;
+  const weekendHours = hour >= 11 && hour < 22;
+  const regularHours = hour >= 9 && hour < 17;
+  if (isWeekend && weekendHours) {
+    document.getElementbyId("open").innerHTML;
+  } else if (isWeekday && regularHours) {
+    document.getElementbyId("open").innerHTML;
+  } else {
+    document.getElementbyId("open").innerHTML;
+  }
+</script>
+
+<body>
+  
+<header>
+<nav class="navbar">
+  <svg width="37" height="37">
+  	<circle cx="18.5" cy="18.5" r="18" fill="#E8590C" />
+		<rect x="10" y="12" width="14" height="13" rx="2" fill="white" />
+		<rect x="9" y="26" width="16" height="2" rx="1" fill="white" />
+    <circle cx="24" cy="18" r="4" fill="none" stroke="white" />
+  </svg>
+      <a href="#menu">Menu</a>
+      <a href="#specials">Specials</a>
+      <a href="#find">Find Us</a>
+      <a class="cta" href="#book">Book a Table</a>  
+</nav>
+  
+  
+<section id="hero">
+	<h1>Kashy's Cafe</h1>
+	<p class="tagline">
+  	<p id="open"></p>
+    Welcome to my cafe, <br>
+    coffee's served here.
+  </p>
+  <button onclick="alert('Call us at 600-900-CAFE')"> Order Now </button>
+  <br>
+  <canvas id="sign" width="140" height="140">
+  <h2 id="menu">Menu</h2>
+
+  <p>
+   <img src=https://www.w3schools.com/w3images/croissant.jpg height=120px alt="croissant">
+   <img src=https://www.w3schools.com/w3images/sandwich.jpg height=120px alt="sandwich">
+   <img src=https://www.w3schools.com/w3images/popsicle.jpg height=120px alt="popsicle">
+  <p>
+	<table>
+    <tr> 
+      <th>Item</th>
+      <th>Price</th> 
+    </tr>
+    <tr> <td>&#9749; Espresso</td>
+    		 <td>$3</td> 
+    </tr>
+    <tr> <td> <span class="tag vegan">Vegan</span>&#9749; Cappuccino</td>			 
+      	 <td>$4</td> 
+    </tr>
+    <tr> <td>&#129360; Croissant</td>
+      	 <td>$3</td> 
+    </tr>
+    <tr> <td> <span class="tag">New</span>&#129374; Pancake stack</td>
+      	 <td>$7</td> 
+    </tr>
+    <tr> <td> <span class="tag">New</span>&#127826; Cherry croissant</td>
+      	 <td>$4</td> 
+    </tr>
+  </table>
+</section>
+  
+<main class="grid">
+<section class="card wide" id="story">
+  <h2> How we started </h2>
+  <p> so basically we started doing stuff </p>
+  <p> and then we started doing other stuff </p>
+  <img src="https://www.w3schools.com/w3images/coffeeshop.jpg" alt="Our café with wooden tables" width="400">
+</section>
+    
+<section class="card" id="specials">
+  <h2>Today's Specials</h2>
+  <p> Today's special: Cardigan's Skillet! 
+    <del>$15.99</del> <ins>$11.99</ins>
+  </p>
+  <p> <mark> it's so good! </mark> </p>
+  <article>
+    <h3>Cherry Croissant Day</h3>
+    <p>Posted <time datetime="2026-11-10">November 10</time></p>
+    <figure>
+      <img src="https://www.w3schools.com/w3images/cherries.jpg">
+      <figcaption>Fresh cherries, baked in at 6 every morning.</figcaption>
+    </figure>
+  </article>
+</section>
+    
+<section class="card">
+  <h2> Guest Reviews </h2>
+  <p>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+ 	</p>
+  <blockquote> "This place eats me out!!" </blockquote>
+  <p>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+  </p>
+  <blockquote> "I got straight teeth eating here" </blockquote>
+  <p>
+    <cite> Times Magazine </cite>
+  </p>
+</section>
+    
+<section class="card">
+  <h2 id="hours">
+    <dl>
+      <dt>
+        Weekday <dd>9:00 AM - 5:00 PM</dd>
+      </dt>
+      <dt>
+        Weekend <dd>11:00 AM - 10:00 PM</dd>
+      </dt>
+    </dl>
+  </h2>
+</section>
+
+<section class="card">
+  <h2 id="find">Find Us</h2>
+  <iframe src="https://maps.google.com/maps?q=Chania&output=embed" title="Map to Kashy's Café"></iframe>
+</section>
+
+<section class="card">
+  <h2> Socials! </h2>
+  <p style="color:#aa0000; font-weight: bold">
+    Follow us on our
+    <a href="https://www.instagram.com/baig_kashan_/?hl=en" target="_blank">
+      insta!
+    </a>
+  </p>
+</section>
+  
+<section class="card" id="kitchen">
+	<h2>More on us</h2>
+	<video controls="true" poster="https://www.w3schools.com/w3images/chef.jpg">
+  <source type="video/mp4" src="https://www.w3schools.com/html/mov_bbb.mp4"><source>
+  </video>
+</section>
+
+<section class="card wide">
+  <h2>FAQ</h2>
+  
+  <details open>
+    <summary> Any vegan options? </summary>
+    <p>Yes we gotta bunch of vegan options</p>
+  </details>
+  
+  <details>
+    <summary>Any cool things?</summary>
+    <p>We got iced coffee if that's what ur into</p>
+  </details>
+ 	
+  <details>
+    <summary>Are there cats?</summary>
+    <p>Sometimes there's a cat named Jacob Johnson who comes by</p>
+  </details>
+  
+</section>
+
+<aside>
+  <h2>Wifi?</h2>
+  <kbd>Cafestorial</kbd>
+</aside>
+  
+</main>
+
+<section class = "card full" id="book">
+  <h2>Booking</h2>
+  <form action="/action_page.php">
+    <fieldset>
+      <legend>Details</legend>
+        <label for="name">Name</label>
+          <input required="true" type="text" id="name" name="name"></input>
+      
+      	<label for="email">Email</label>	
+          <input required="true" type="email" id="email" name="email"></input>
+    
+    		<label for="day">Day</label>
+    			<input type="date" id="day" name="day"></input>
+  
+  			<label for="time">Time</label>
+  				<input type="time" id="time" name="time"></input>
+    </fieldset>
+		<label for="guests">Guests</label>
+			<input type="number" id="guests">
+		<p>Where do you want to sit?</p>
+		<label for="seat">Inside</label>
+			<input type="radio" name="seat"></input>
+		<label for="seat">Terrace</label>
+			<input type="radio" name="seat"></input>
+		<label for="birthday">Birthday</label>
+			<input type="checkbox" name="birthday"></input>
+		<label for="wishes">Comments</label>
+			<textarea name="notes" rows="3"></textarea>
+		<input type="submit" value="Book my table"><input>
+  </form>
+</section>
+
+<footer>
+  <p>
+    &copy; 2026 Kashy's Cafe <br>
+    2103 Mapleview Road
+  </p> 
+</footer>
+
+<script>
+  const ctx = document.getElementById("sign").getContext("2d");
+  ctx.fillStyle = "#111111";
+  ctx.beginPath();
+  ctx.arc(70, 70, 68, 0, 2 * Math.PI);
+  ctx.fill();
+  ctx.fillStyle = "white";
+  ctx.font = "bold 18px sans-serif";
+  ctx.textAlign = "center";
+  ctx.fillText("Happy hour", 70, 66);
+  ctx.fillText("3 to 5", 70, 90);
+</script>
+</body>
+</html>
